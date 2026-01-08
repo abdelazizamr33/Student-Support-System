@@ -1,0 +1,11 @@
+C:\Users\abdelaziz amr\RiderProjects\Presentation Layer\Business Logic Layer\bin\Debug\net8.0\Business Logic Layer.deps.json
+C:\Users\abdelaziz amr\RiderProjects\Presentation Layer\Business Logic Layer\bin\Debug\net8.0\Business Logic Layer.dll
+C:\Users\abdelaziz amr\RiderProjects\Presentation Layer\Business Logic Layer\bin\Debug\net8.0\Business Logic Layer.pdb
+C:\Users\abdelaziz amr\RiderProjects\Presentation Layer\Business Logic Layer\obj\Debug\net8.0\Business Logic Layer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abdelaziz amr\RiderProjects\Presentation Layer\Business Logic Layer\obj\Debug\net8.0\Business Logic Layer.AssemblyInfoInputs.cache
+C:\Users\abdelaziz amr\RiderProjects\Presentation Layer\Business Logic Layer\obj\Debug\net8.0\Business Logic Layer.AssemblyInfo.cs
+C:\Users\abdelaziz amr\RiderProjects\Presentation Layer\Business Logic Layer\obj\Debug\net8.0\Business Logic Layer.csproj.CoreCompileInputs.cache
+C:\Users\abdelaziz amr\RiderProjects\Presentation Layer\Business Logic Layer\obj\Debug\net8.0\Business Logic Layer.dll
+C:\Users\abdelaziz amr\RiderProjects\Presentation Layer\Business Logic Layer\obj\Debug\net8.0\refint\Business Logic Layer.dll
+C:\Users\abdelaziz amr\RiderProjects\Presentation Layer\Business Logic Layer\obj\Debug\net8.0\Business Logic Layer.pdb
+C:\Users\abdelaziz amr\RiderProjects\Presentation Layer\Business Logic Layer\obj\Debug\net8.0\ref\Business Logic Layer.dll
